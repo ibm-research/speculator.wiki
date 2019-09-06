@@ -3,12 +3,12 @@
 
 In this wiki, you can find all the information related to **speculator**:
 
-- [Design](../Design)
-- [Project Structure](../Structure)
-- [Installation Requirements](../Requirements)
-- [Build Information](../Build)
-- [_speculator_mon_ usage](../Usage)
-- [Add new test[s]](../Tests)
-- [post_processing usage](../Final_Report)
-- [Examples](../Examples)
-- [FAQ](../FAQ)
+- [Design](Design)
+- [Project Structure](Structure)
+- [Installation Requirements](Requirements)
+- [Build Information](Build)
+- [_speculator_mon_ usage](Usage)
+- [Add new test[s]](Tests)
+- [post_processing usage](Final_Report)
+- [Examples](Examples)
+- [FAQ](FAQ)
