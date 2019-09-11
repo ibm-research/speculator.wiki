@@ -14,4 +14,12 @@ sudo apt install cmake
 sudo apt install nasm  
 ```
 
+Other two hard requirements for speculator to work properly are:
+
+1) The system should be booted without **Secure Boot**
+
+2) The `msr` kernel module should be loaded:
+
+`sudo modprobe msr`
+
 
