@@ -12,11 +12,11 @@ not loaded. To solve this problem simply run the following command:
 In case of further errors make sure that your kernel has the module installed.
 
 
-###2) Why I receive "impossible write to " error?
+###2) Why I receive "wrmsr: pwrite: Operation not permitted" error?
 
 This error indicates that the system has been booted with **Secure Boot** and
-therefore the system is in restricted mode. The only current solution to this is
-to disable secure boot
+therefore the Linux kernel is in "lockdown" mode. The only current solution to this is
+to disable secure boot. Check this for more information [here](https://wiki.debian.org/SecureBoot).
 
 ###3) Why the postprocessing fails?
 
