@@ -1,1 +1,1 @@
-[TBD]
+[check here for now](https://github.com/ibm-research/speculator/blob/artifact_evaluation/ARTIFACT.md)
