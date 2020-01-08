@@ -1,4 +1,7 @@
-### References
+Here it is possible to find a bunch of links of useful resources about
+speculative execution,  micro-architecture, perf_events, the PMC infrastructure
+and so on.
+
 [rdpmc blog entry](https://software.intel.com/en-us/forums/software-tuning-performance-optimization-platform-monitoring/topic/595214)
 
 [Compiler Performance Bible](http://www.agner.org/optimize/)
