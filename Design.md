@@ -1,1 +1,1 @@
-[TBD]
+![](../img/speculator-new.pdf)[TBD]
