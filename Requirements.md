@@ -7,7 +7,7 @@ The following packages needs to be installed:
 
 ```
 sudo apt install libjson-c-dev
-sudo apt install libpfm4-deva  
+sudo apt install libpfm4-dev  
 sudo apt install ninja-build (optional)  
 sudo apt install python-sqlalchemy  
 sudo apt install cmake  
